@@ -49,6 +49,8 @@ and the system does not need to keep running.
 <p align="center">
 <img width="624" height="657" alt="Circuit Diagram" src="https://github.com/user-attachments/assets/f66b6cf3-8b31-496f-b15a-504dd80788be" /></p>
 
+## PCB Design
+
 ## Code
 The sketch is in `parking_assist.ino`. Two settings at the top control
 the power-saving behavior:
