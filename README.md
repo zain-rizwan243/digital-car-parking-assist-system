@@ -61,6 +61,7 @@ the power-saving behavior:
 
 ## Repository Contents
 - `parking_assist.ino` - Arduino code
+- `PCB Design/`
 
 ## Author
 Zain Rizwan - Electrical Engineer<br>
