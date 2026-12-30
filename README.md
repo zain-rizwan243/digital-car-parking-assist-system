@@ -44,6 +44,7 @@ and the system does not need to keep running.
 
 ## Software
 - Arduino IDE
+- KiCAD 7.0
 
 ## Circuit Diagram
 <p align="center">
@@ -76,7 +77,8 @@ the power-saving behavior:
 
 ## Repository Contents
 - `parking_assist.ino` - Arduino code
-- `PCB Design/`
+- `PCB Design/` - KiCad 7.0 project (project file, schematic and PCB layout)
+- `Park_Assist_System.pdf` - plot of the PCB layout
 
 ## Author
 Zain Rizwan - Electrical Engineer<br>
