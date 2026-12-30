@@ -50,6 +50,21 @@ and the system does not need to keep running.
 <img width="624" height="657" alt="Circuit Diagram" src="https://github.com/user-attachments/assets/f66b6cf3-8b31-496f-b15a-504dd80788be" /></p>
 
 ## PCB Design
+Designed in KiCad as one board with two sections, split by a V-cut line
+(marked on the User Comments layer for the manufacturer):
+- **Sensor board** (104.8 mm x 25.4 mm): Arduino Nano, ultrasonic sensor, buzzer
+- **LED board** (60.6 mm x 17.8 mm): LED strip
+
+Each board has its own male header, so they can be joined with a strip
+cable. The sensor board can sit low in the garage while the LED strip is
+mounted higher, where the driver can see it.
+
+Both boards use bottom copper only, with filled ground zones.
+
+<p align="center">
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/f4eea4d3-70ab-4fc9-acd1-9205fdcf954d" />
+<img width="80%" alt="image" src="https://github.com/user-attachments/assets/ee84175b-73c4-4a0b-a415-0231bf27ec7b" />
+</p>
 
 ## Code
 The sketch is in `parking_assist.ino`. Two settings at the top control
